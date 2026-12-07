@@ -45,6 +45,16 @@
     ],
     "*.{json,md,yml}": "oxfmt"
   },
+  "devEngines": {
+    "packageManager": {
+      "name": "npm",
+      "version": "11.x"
+    },
+    "runtime": {
+      "name": "node",
+      "version": "24.x"
+    }
+  },
   "engines": {
     "node": ">=24"
   },
