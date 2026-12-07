@@ -10,6 +10,6 @@
       ]
     }
   },
-  "postCreateCommand": ["corepack enable", "npm ci"],
+  "postCreateCommand": ["npm ci"],
   "remoteUser": "node"
 }
