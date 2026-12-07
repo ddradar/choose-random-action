@@ -45,10 +45,19 @@
     ],
     "*.{json,md,yml}": "oxfmt"
   },
+  "devEngines": {
+    "packageManager": {
+      "name": "npm",
+      "version": "11.x"
+    },
+    "runtime": {
+      "name": "node",
+      "version": "24.x"
+    }
+  },
   "engines": {
     "node": ">=24"
   },
-  "packageManager": "npm@11.11.0",
   "allowScripts": {
     "esbuild@0.28.2": true
   }
